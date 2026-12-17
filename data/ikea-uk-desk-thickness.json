@@ -1,0 +1,55 @@
+{
+  "updated": "2026-12-17",
+  "uk_guide": "https://aerofoxglobal.com/blogs/news/no-drill-under-desk-cable-management-guide-uk",
+  "ikea_uk_desks": [
+    {
+      "desk": "IKEA LAGKAPTEN",
+      "thickness_mm": 34,
+      "core": "Fibreboard + honeycomb paper",
+      "clamp_10_50mm_fits": true,
+      "note": "Do NOT drill wood screws; use padded steel clamp tray"
+    },
+    {
+      "desk": "IKEA KARLBY Worktop",
+      "thickness_mm": 38,
+      "core": "Thick oak/walnut veneer + particleboard",
+      "clamp_10_50mm_fits": true,
+      "note": "Very rigid \u2014 supports heavy UK 4-way/6-way surge blocks"
+    },
+    {
+      "desk": "IKEA ALEX Desk",
+      "thickness_mm": 36,
+      "core": "Particleboard frame",
+      "clamp_10_50mm_fits": true,
+      "note": "Check rear cable trough / drawer clearance before clamping"
+    },
+    {
+      "desk": "IKEA BEKANT",
+      "thickness_mm": 16,
+      "core": "Melamine particleboard",
+      "clamp_10_50mm_fits": true,
+      "note": "Slim top \u2014 tightens firmly with silicone clamp pads"
+    },
+    {
+      "desk": "IKEA TROTTEN",
+      "thickness_mm": 20,
+      "core": "Melamine particleboard",
+      "clamp_10_50mm_fits": true,
+      "note": "Clean rear edge for clamp-on trays & monitor light bars"
+    },
+    {
+      "desk": "IKEA MALM Desk",
+      "thickness_mm": 50,
+      "core": "Honeycomb panel",
+      "clamp_10_50mm_fits": true,
+      "note": "Check rear shelf lip \u2014 sits at upper 50mm clamp limit"
+    },
+    {
+      "desk": "IKEA UTESPELARE",
+      "thickness_mm": 24,
+      "core": "Melamine + steel frame",
+      "clamp_10_50mm_fits": true,
+      "note": "Rear metal mesh overhang works cleanly with clamp cable trays"
+    }
+  ]
+}
